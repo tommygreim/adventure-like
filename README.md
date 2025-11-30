@@ -116,6 +116,9 @@ You can use any OpenRouter-compatible model. Popular choices:
 - `anthropic/claude-3-sonnet` - Great for creative writing
 - `anthropic/claude-3-opus` - Highest quality
 - `google/gemini-pro` - Good balance
+- `x-ai/grok-beta` - Grok 2, fast and creative
+- `x-ai/grok-vision-beta` - Grok 2 with vision capabilities
+- `x-ai/grok-4.1-fast:free` - Grok 4 Fast (free tier)
 
 ### File Structure
 

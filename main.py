@@ -75,6 +75,9 @@ class TextAdventure:
                 self.ui.show_message("  - anthropic/claude-3-sonnet")
                 self.ui.show_message("  - anthropic/claude-3-opus")
                 self.ui.show_message("  - google/gemini-pro")
+                self.ui.show_message("  - x-ai/grok-beta (Grok 2)")
+                self.ui.show_message("  - x-ai/grok-vision-beta (Grok 2 Vision)")
+                self.ui.show_message("  - x-ai/grok-4.1-fast:free (Grok 4 Fast - Free)")
                 model = self.ui.get_input("Enter model name")
                 if model:
                     self.config.set_model(model)
